@@ -1,0 +1,73 @@
+\section{Project Assignment}
+\subsection{Context}
+
+Anthropogenic climate crisis poses a serious risk to the planet, 
+its biodiversity, and our species. One sector that is particularly 
+impactful is the energy sector, which accounts for roughly 19\% of 
+all CO2 emissions in the Netherlands (data from 2022)\cite{Netherlands_2024}. 
+So, the energy transition stands as a priority when it comes to climate 
+action.
+
+Floading situates itself neatly as a key player in the energy transition, 
+not because it produces energy, but because it empowers the process of 
+electrification, and has the power to sway its client's energy 
+consumption patterns. According to MIT, freight transportation accounts 
+for 8\% of global greenhouse gas emissions\cite{Agency_2018}, 65\% of 
+which comes from road vehicles\cite{mitfreight}. 
+
+Floading's customers generate data as part of adhering to the services 
+Floading offers. This data represents the client's decision of electrifying 
+at least part of their fleet, amongst other efforts that could be considered
+as environmentally conscious. This data is very useful to the client, since 
+it can be translated and used to report on such decisions.
+
+As part of the European Green Deal, the Corporate Sustainability 
+Reporting Directive (CSRD) was introduced as a means to ensure transparency 
+in corporate sustainability reporting. A companies partnership with Floading
+is a corporate decision which has impact on the climate, since it signifies
+a wider shift into electrification. Furthermore, how client's use Floading's
+systems also plays a role in decreasing greenhouse gas emissions. 
+This impact is recorded by Floading, which means that this data can be made
+visible and interpretable using data analysis techniques.
+
+One of those systems allows for clients to schedule charging sessions when
+the price of energy is at its lowest. A reasonable assumption would be that
+the moments where the price of energy is lowest correlates neatly with 
+the highest portion of renewables in the grid.
+
+\subsection{Assignments}
+
+The main task of this internship will focus on developing a method for dynamically
+generating CSRD reports on demand for Floading's customers to download.
+This assignment will require contacting customers to better understand their business needs 
+in relation to how the generation of the report should carry on.
+The communication with the customer could reveal some requirements in the formatting
+of the output. Such is the main question of the assignment:
+\textbf{How can Floading facilitate the generation of a CSRD report?}
+The deliverable is thus made less concrete, but the formulation of the question
+leaves room for the client to steer the implementation of the task in the
+best suitable direction.
+
+If this main task is completed significantly before the end of the
+internship, the second task would be to analyse, with recourse to 
+Data Science techniques, the overlap between optimise-for-price and 
+optimise-for-less-carbon charging suggestions. 
+Floading offers a feature that allows the user to charge their fleet 
+based on the time of day where energy is least expensive. 
+The null hypothesis is that this time window overlaps with the time 
+window where less carbon is being released as a result of feeding the 
+energy grid. The goal of this task would be to analyise how they overlap; 
+if the overlap is perfect, then there is nothing to do; if they don't 
+perfectly overlap but there is a sweet spot where both overlap neatly, 
+then integrating that into the current system would be the deliverable.
+We can formulate a question for this task as follows:
+\textbf{How neatly do the time windows that optimise for price, and the time
+windows that optimise for less carbon release overlap?}
+
+\subsection{Conditions}
+
+Throughout this project, all documentation will
+be done using \LaTeX, for easy version control.
+All prototyping code will be written in Python Notebook formatting for
+easier documentation, and be in the same git repo as the documentation.
+However, the implementation will be in Floading's private repo.

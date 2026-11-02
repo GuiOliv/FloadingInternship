@@ -1,0 +1,39 @@
+\documentclass[print]{styledarticle}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Load packages here! (or at least, before \ProcessPackages)
+\usepackage{extra}
+\usepackage{algpseudocode}
+\usepackage{algorithm}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage[table,xcdraw]{xcolor}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ProcessPackages
+
+% \newcommand*\runningtitle{}     % Define how title is displayed in header
+% \newcommand*\runningauthor{}    % Define how author is displayed in header
+
+\title{Project Plan}
+\author{Guilherme Oliveira}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{multicols}{2}
+
+    \input{ProjectAssignment}
+
+    \input{ApproachAndPlanning}
+
+    \input{Risks}
+    
+\end{multicols}
+
+
+\bibliographystyle{plain} 
+\bibliography{refs} 
+\end{document}
