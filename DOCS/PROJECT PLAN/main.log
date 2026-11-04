@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.6.23)  2 NOV 2026 12:37
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.6.23)  4 NOV 2026 11:51
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -878,13 +878,32 @@ Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
 \colbreak@box=\box146
 \mc@col@check@num=\count375
 \g__mc_curr_col_int=\count376
+) (/usr/share/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen328
+\lightrulewidth=\dimen329
+\cmidrulewidth=\dimen330
+\belowrulesep=\dimen331
+\belowbottomsep=\dimen332
+\aboverulesep=\dimen333
+\abovetopsep=\dimen334
+\cmidrulesep=\dimen335
+\cmidrulekern=\dimen336
+\defaultaddspace=\dimen337
+\@cmidla=\count377
+\@cmidlb=\count378
+\@aboverulesep=\dimen338
+\@belowrulesep=\dimen339
+\@thisruleclass=\count379
+\@lastruleclass=\count380
+\@thisrulewidth=\dimen340
 ) (/usr/share/texmf-dist/tex/latex/colortbl/colortbl.sty
 Package: colortbl 2024/10/29 v1.0k Color table columns (DPC)
  (/usr/share/texmf-dist/tex/latex/tools/array.sty
 Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
-\col@sep=\dimen328
+\col@sep=\dimen341
 \ar@mcellbox=\box147
-\extrarowheight=\dimen329
+\extrarowheight=\dimen342
 \NC@list=\toks54
 \extratabsurround=\skip154
 \backup@length=\skip155
@@ -892,7 +911,7 @@ Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 )
 \everycr=\toks55
 \minrowclearance=\skip156
-\rownum=\count377
+\rownum=\count381
 )
 
 LaTeX Warning: Package "xcolor" has already been loaded: ignoring load-time
@@ -901,36 +920,36 @@ LaTeX Warning: Package "xcolor" has already been loaded: ignoring load-time
 (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
  (/usr/share/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count378
-\scratchdimen=\dimen330
+\scratchcounter=\count382
+\scratchdimen=\dimen343
 \scratchbox=\box149
-\nofMPsegments=\count379
-\nofMParguments=\count380
+\nofMPsegments=\count383
+\nofMParguments=\count384
 \everyMPshowfont=\toks56
-\MPscratchCnt=\count381
-\MPscratchDim=\dimen331
-\MPnumerator=\count382
-\makeMPintoPDFobject=\count383
+\MPscratchCnt=\count385
+\MPscratchDim=\dimen344
+\MPnumerator=\count386
+\makeMPintoPDFobject=\count387
 \everyMPtoPDFconversion=\toks57
 ) (/usr/share/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
@@ -940,8 +959,8 @@ File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: changepage package is loaded.
-\caption@adjustwidth@hsize=\dimen332
-\caption@adjustwidth@linewidth=\dimen333
+\caption@adjustwidth@hsize=\dimen345
+\caption@adjustwidth@linewidth=\dimen346
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
@@ -980,103 +999,38 @@ Package caption Info: End \AtBeginDocument code.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring ON on input line 22.
+Package hyperref Info: Link coloring ON on input line 23.
+(./main.out) (./main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 24.
-(/usr/share/texmf-dist/tex/latex/amsfonts/umsa.fd
+LaTeX Font Info:    Trying to load font information for U+msa on input line 25.
+ (/usr/share/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 24.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 25.
  (/usr/share/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-) (/usr/share/texmf-dist/tex/generic/pgfornament/vectorian/vectorian88.pgf) (./ProjectAssignment.tex
+) (/usr/share/texmf-dist/tex/generic/pgfornament/vectorian/vectorian88.pgf) (./ProjectAssignment.tex) (./ApproachAndPlanning.tex [1
 
-LaTeX Warning: Citation `Netherlands_2024' on page 1 undefined on input line 7.
-
-
-LaTeX Warning: Citation `Agency_2018' on page 1 undefined on input line 15.
-
-
-LaTeX Warning: Citation `mitfreight' on page 1 undefined on input line 16.
-
-) (./ApproachAndPlanning.tex [1
-
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]) (./Risks.tex
-
-LaTeX Warning: No positions in optional float specifier.
-               Default added (so using `tbp') on input line 3.
-
-./Risks.tex:14: Undefined control sequence.
-<argument> \begin {tabular}{|l|l|l|} \toprule 
-                                              \rowcolor [HTML]{C0C0C0} Risks...
-l.14 }
-      
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./Risks.tex:14: Undefined control sequence.
-<recently read> \midrule 
-                         
-l.14 }
-      
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./Risks.tex:14: Undefined control sequence.
-<recently read> \midrule 
-                         
-l.14 }
-      
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./Risks.tex:14: Undefined control sequence.
-<recently read> \midrule 
-                         
-l.14 }
-      
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./Risks.tex:14: Undefined control sequence.
-<recently read> \bottomrule 
-                            
-l.14 }
-      
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]) (./Risks.tex)
+Overfull \hbox (5.0097pt too wide) in paragraph at lines 3--34
+[]
+ []
 
 
-Package multicol Warning: Floats and marginpars not allowed inside `multicols' environment!.
+Underfull \hbox (badness 10000) in paragraph at lines 3--34
 
+ []
 
-Package multicol Warning: Floats and marginpars not allowed inside `multicols' environment!.
-
-) (./main.bbl
+(./main.bbl
 Underfull \hbox (badness 10000) in paragraph at lines 8--12
 []\T1/cmr/m/n/10 Suzanne Greene.  Freight Trans-porta-tion.  [][]$\T1/cmtt/m/n/10 https : / / climate . mit . edu / explainers /
  []
 
 )
 
-Package caption Warning: Unused \captionsetup[ruled] on input line 13.
+Package caption Warning: Unused \captionsetup[ruled] on input line 14.
 See the caption package documentation for explanation.
 
 [2] (./main.aux)
@@ -1084,35 +1038,22 @@ See the caption package documentation for explanation.
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `main.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  F4EFEA85B31FF0F5BD67BC7C9C3371CE;863.
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: F4EFEA85B31FF0F5BD67BC7C9C3371CE;863.
  ) 
 Here is how much of TeX's memory you used:
- 31143 strings out of 469515
- 609161 string characters out of 5470807
- 1066212 words of memory out of 5000000
- 59221 multiletter control sequences out of 15000+600000
+ 31219 strings out of 469515
+ 610341 string characters out of 5470807
+ 1070096 words of memory out of 5000000
+ 59289 multiletter control sequences out of 15000+600000
  641280 words of font info for 76 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 137i,17n,143p,566b,665s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 137i,15n,143p,566b,665s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm0700.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfsx1200.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb>
-Output written on main.pdf (2 pages, 144029 bytes).
+Output written on main.pdf (2 pages, 145911 bytes).
 PDF statistics:
- 81 PDF objects out of 1000 (max. 8388607)
- 60 compressed objects within 1 object stream
+ 109 PDF objects out of 1000 (max. 8388607)
+ 88 compressed objects within 1 object stream
  18 named destinations out of 1000 (max. 500000)
- 13 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 77 words of extra memory for PDF output out of 10000 (max. 10000000)
 
