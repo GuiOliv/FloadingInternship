@@ -23,47 +23,59 @@ it can be translated and used to report on such decisions.
 
 As part of the European Green Deal, the Corporate Sustainability 
 Reporting Directive (CSRD) was introduced as a means to ensure transparency 
-in corporate sustainability reporting. A companies partnership with Floading
+in corporate sustainability reporting. A company's partnership with Floading
 is a corporate decision which has impact on the climate, since it signifies
 a wider shift into electrification. Furthermore, how client's use Floading's
 systems also plays a role in decreasing greenhouse gas emissions. 
-This impact is recorded by Floading, which means that this data can be made
-visible and interpretable using data analysis techniques.
 
 One of those systems allows for clients to schedule charging sessions when
 the price of energy is at its lowest. A reasonable assumption would be that
 the moments where the price of energy is lowest correlates neatly with 
 the highest portion of renewables in the grid.
 
+This impact is recorded by Floading, which means that this data can be made
+visible and interpretable using data analysis techniques.
+Floading's clients might be obliged to report in compliance with the CSRD, 
+or have data/metrics requested by a company that is required to fill a CSRD report.
+Even if a client does not meet the thresholds for involuntary reporting, they might want to
+voluntarily report on their sustainability goals. This option is supported by the 
+Voluntary Sustainability Reporting Standard for VSMEs (VSME for short).
+Nevertheless, it is important for clients to have easy access to their data.
+
 \subsection{Assignments}
 
-The main task of this internship will focus on developing a method for dynamically
-generating CSRD reports on demand for Floading's customers to download.
+The main task of this internship will focus on supplying Floading's partners with the metrics they need
+to report on their sustainability goals.
 This assignment will require contacting customers to better understand their business needs 
 in relation to how the generation of the report should carry on.
 The communication with the customer could reveal some requirements in the formatting
 of the output. Such is the main question of the assignment:
-\textbf{How can Floading facilitate the generation of a CSRD report?}
+\textbf{How can Floading facilitate corporate sustainability reporting?}
 The deliverable is thus made less concrete, but the formulation of the question
 leaves room for the client to steer the implementation of the task in the
 best suitable direction.
-A full report might not be possible, under the current understanding of the makeup
-of a report of this nature, but one must be open to the possibility of 
-that understanding to be overturned. Despite this possibility, common sense
-would posit that either providing the data in such a format that is compliant 
-with the reporting methodology, or generating a portion of the report 
-are the most likely courses of action. It is however impossible to know for sure
+Possible deliverables could be: providing the data in such a format that is compliant 
+with the reporting methodology, or generating a portion of the report.
+It is however impossible to know for sure
 without prior in-depth research, and in absence of client interviews.
 The main challenges explored in this assignment will be:
 \begin{itemize}
     \item To research the necessary data analysis methods in order to produce or contribute to the production of a CSRD report;
-    \item To build a data analysis pipeline which complies with the requirements of the CSRD, or can be used by the customers for the purposes of their CSRD reporting;
-    \item To build a maintainable and expandable system that can output the results of the pipeline in the desired way;
+    \item To build a data analysis pipeline which complies with the requirements of the CSRD, 
+    amongst other EU directives, or can be used by the customers for the purposes of their CSRD reporting;
+    \item To build a maintainable and expandable system that can output the results of the 
+    pipeline in the desired way;
     \item To ensure that the client's data can securely reach the client, and only the client.
-    \item To collect, and subsequently deliver relevant metrics that the client's have a preference for reporting.
+    \item To collect, and subsequently deliver relevant metrics that the client's have a 
+    preference for reporting.
 \end{itemize}
 Furthermore, the feature must be developed with data privacy in mind i.e. 
 customers can only have access to the data which belongs to them.
+Access to these metrics should be easy, and done via the client dashboard that organisation managers use
+to overview their chargers, energy meters, sessions, amongst other actions.
+
+Other metrics that clients manifest interest in will also be explored as to be implemented in the
+client dashboard where they would best fit.
 
 If this main task is completed significantly before the end of the
 internship, the second task would be to analyse, with recourse to 
@@ -94,7 +106,8 @@ The company stakeholder will stir the way that the research is implemented, depe
 \subsection{Conditions}
 
 Throughout this project, all documentation will
-be done using \LaTeX, for easy version control.
+be done using \LaTeX paired with Git, for easy version control.
 All prototyping code will be written in Python Notebook formatting for
 easier documentation, and be in the same git repo as the documentation.
-However, the implementation will be in Floading's private repo.
+However, the implementation will be in Floading's private repo. All pull requests in this repo will
+be properly reviewed by the mentor.
