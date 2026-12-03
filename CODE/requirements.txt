@@ -1,0 +1,4 @@
+pandas
+django
+-i https://download.pytorch.org/whl/nightly/cu135
+torch
