@@ -10,4 +10,4 @@ def ConnectDb():
 
 class to_df:
     def __rmatmul__(self, q : QuerySet) -> DataFrame:
-        return DataFrame(list(q.values()))
+        return DataFrame(list(q))
