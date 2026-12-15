@@ -113,4 +113,3 @@ def kgCO2e_session_with_savings(start : datetime, end : datetime, totalenergy : 
 
 def solar_co2_savings(kwh : float, emissionFactor : float) -> float:
     return kwh * emissionFactor
-

@@ -1055,6 +1055,35 @@ class Dashboardpreferences(models.Model):
         managed = False
         db_table = 'dashboardPreferences'
 
+class Organizationalunits(models.Model):
+    id = models.CharField(primary_key=True, max_length=900)
+    parentid = models.TextField(db_column='parentID', blank=True, null=True)  # Field name made lowercase.
+    name = models.TextField(blank=True, null=True)
+    code = models.TextField(blank=True, null=True)
+    status = models.CharField(max_length=8, blank=True, null=True)
+    energymetergatewayid = models.TextField(db_column='energymeterGatewayID', blank=True, null=True)  # Field name made lowercase.
+    gatewayprovider = models.TextField(db_column='GatewayProvider', blank=True, null=True)  # Field name made lowercase.
+    has_api_access = models.BooleanField()
+    pricemarkupctperkwh = models.FloatField(db_column='PriceMarkupCtPerKwh')  # Field name made lowercase.
+
+
+    class Meta:
+        managed = False
+        db_table = 'organizationalUnits'
+
+class Energymeters(models.Model):
+    energymeterid = models.CharField(db_column='energyMeterID', primary_key=True, max_length=900)  # Field name made lowercase.
+    name = models.TextField(blank=True, null=True)
+    gatewayid = models.TextField(db_column='gatewayID', blank=True, null=True)  # Field name made lowercase.
+    id = models.AutoField(db_column='ID')  # Field name made lowercase.
+    metertype = models.CharField(max_length=255, blank=True, null=True)
+    status = models.TextField(db_column='Status', blank=True, null=True)  # Field name made lowercase.
+    statustimestamp = models.DateTimeField(db_column='StatusTimestamp', blank=True, null=True)  # Field name made lowercase.
+    organizationalunit = models.ForeignKey(Organizationalunits)
+
+    class Meta:
+        managed = False
+        db_table = 'energyMeters'
 
 class Energymetervalues(models.Model):
     id = models.AutoField(db_column='ID', primary_key=True)  # Field name made lowercase.
@@ -1074,6 +1103,8 @@ class Energymetervalues(models.Model):
     real_power_l3 = models.FloatField(blank=True, null=True)
     real_power_sum = models.FloatField(blank=True, null=True)
     frequency = models.FloatField(blank=True, null=True)
+
+    energymeter = models.ForeignKey(Energymeters)
 
     class Meta:
         managed = False
@@ -1115,19 +1146,6 @@ class EnergymetervaluesOld(models.Model):
         managed = False
         db_table = 'energyMeterValues_old'
 
-
-class Energymeters(models.Model):
-    energymeterid = models.CharField(db_column='energyMeterID', primary_key=True, max_length=900)  # Field name made lowercase.
-    name = models.TextField(blank=True, null=True)
-    gatewayid = models.TextField(db_column='gatewayID', blank=True, null=True)  # Field name made lowercase.
-    id = models.AutoField(db_column='ID')  # Field name made lowercase.
-    metertype = models.CharField(max_length=255, blank=True, null=True)
-    status = models.TextField(db_column='Status', blank=True, null=True)  # Field name made lowercase.
-    statustimestamp = models.DateTimeField(db_column='StatusTimestamp', blank=True, null=True)  # Field name made lowercase.
-
-    class Meta:
-        managed = False
-        db_table = 'energyMeters'
 
 
 class Inactivechargepoints(models.Model):
@@ -1229,22 +1247,6 @@ class Operationalstatus(models.Model):
     class Meta:
         managed = False
         db_table = 'operationalStatus'
-
-
-class Organizationalunits(models.Model):
-    id = models.CharField(primary_key=True, max_length=900)
-    parentid = models.TextField(db_column='parentID', blank=True, null=True)  # Field name made lowercase.
-    name = models.TextField(blank=True, null=True)
-    code = models.TextField(blank=True, null=True)
-    status = models.CharField(max_length=8, blank=True, null=True)
-    energymetergatewayid = models.TextField(db_column='energymeterGatewayID', blank=True, null=True)  # Field name made lowercase.
-    gatewayprovider = models.TextField(db_column='GatewayProvider', blank=True, null=True)  # Field name made lowercase.
-    has_api_access = models.BooleanField()
-    pricemarkupctperkwh = models.FloatField(db_column='PriceMarkupCtPerKwh')  # Field name made lowercase.
-
-    class Meta:
-        managed = False
-        db_table = 'organizationalUnits'
 
 
 class Plansubscriptions(models.Model):
