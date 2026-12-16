@@ -1066,7 +1066,6 @@ class Organizationalunits(models.Model):
     has_api_access = models.BooleanField()
     pricemarkupctperkwh = models.FloatField(db_column='PriceMarkupCtPerKwh')  # Field name made lowercase.
 
-
     class Meta:
         managed = False
         db_table = 'organizationalUnits'
@@ -1079,7 +1078,7 @@ class Energymeters(models.Model):
     metertype = models.CharField(max_length=255, blank=True, null=True)
     status = models.TextField(db_column='Status', blank=True, null=True)  # Field name made lowercase.
     statustimestamp = models.DateTimeField(db_column='StatusTimestamp', blank=True, null=True)  # Field name made lowercase.
-    organizationalunit = models.ForeignKey(Organizationalunits)
+
 
     class Meta:
         managed = False
@@ -1104,7 +1103,7 @@ class Energymetervalues(models.Model):
     real_power_sum = models.FloatField(blank=True, null=True)
     frequency = models.FloatField(blank=True, null=True)
 
-    energymeter = models.ForeignKey(Energymeters)
+    energymeter = models.ForeignKey(Energymeters, on_delete=models.DO_NOTHING)
 
     class Meta:
         managed = False
