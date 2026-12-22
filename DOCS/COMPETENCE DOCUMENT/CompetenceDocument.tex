@@ -1,0 +1,108 @@
+\documentclass{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+
+\usepackage{newspaper}
+
+\date{\today}
+\currentvolume{1}
+\currentissue{1}
+
+%% [LianTze] The newspaper package also provides 
+%% these commands to set various metadata:
+
+%% The banner headline on the first page
+%%   (The colon after s: is to get a more
+%%   modern majuscule s in this font instead of 
+%%   the medieval tall s. For anyone interested 
+%%   in the history: 
+%%  http://medievalwriting.50megs.com/scripts/letters/historys.htm)
+\SetPaperName{Competence Document}
+
+%% The name used in the running header after
+%% the first page
+\SetHeaderName{Competence Document}
+
+%% and also...
+\SetPaperLocation{Eindhoven}
+\SetPaperSlogan{``Everything you need to know about this semester''}
+\SetPaperPrice{FREE}
+
+
+% [LianTze] times (the package not the font) is rather outdated now; use newtx (see later)
+% \usepackage{times}
+\usepackage{graphicx}
+\usepackage{multicol}
+
+\usepackage{picinpar}
+%uasage of picinpar:
+%\begin{window}[1,l,\includegraphics{},caption]xxxxx\end{window}
+
+\usepackage{newspaper-mod}
+\usepackage{l3sys-query}
+
+%%%%%%%%%  Front matter   %%%%%%%%%%
+
+\usepackage{lipsum}
+
+\begin{document}
+\maketitle
+
+\begin{multicols*}{3}
+
+\byline{About Me}{Guilherme Oliveira}
+
+Guilherme Oliveira is a Portuguese 22 year old male, doing his graduation internship semester and Fontys ICT\@.
+His focus has consistently been on deepening his knowledge in the field of Data Science and Machine Learning, 
+with an intense commitment to ethical considerations.
+\begin{window}[2,r,\includegraphics[width=1.0in]{DSCF6445.jpg},\centerline{The Student}] 
+He ambitions to use is know-how to further humanity's struggle against climate catastrophe.
+Now, he is gonna stop writing in third person, because its way harder than it seems, and this bit about this being a newspaper is getting old.
+\end{window}
+
+\closearticle{}
+
+\headline{Context \& Learning Plan}
+I believe that Artificial Intelligence, among other Data Science techniques, have the powerful ability to draw patterns from large sets of data. This is key to
+solve the climate crisis and avoid societal collapse. In line with that, I also believe that working in
+proll of profit is part of the problem and that the current exploitation of our earth and all its elements,
+including its people, cannot be solved by technology only but through thorough societal reforms.
+Therefore, I aspire to research in a public ownership setting, ways to apply AI and Data Science in
+the context of solving the climate crisis. That is why I sought to find an internship where this
+sensibility is meet; by partnering with Floading and highlighting sustainable aspects of their, and their clients operations.
+
+The internship will focus on improving transparency around the climate impact of Floading's services, which serves the role of facilitating corporate sustainability reporting, and
+by intuitively presenting the relation between user habits and sustainable outcomes, implicitly nudge client's behaviours to be more climate friendly.
+Clients will provide advice, or even concrete requirements for the metrics and features that are to be developed and implemented on the client dashboard.
+Additionally, a study on the overlap between time periods where energy prices are at their cheapest, and carbon grid intensity will be conducted; the results of which
+shall result in advice that may or may not prompt finetuning of the current smart charging system already in place for Floading customers.
+
+The result of this intership shall be made material by adding ways to visualise these metrics throughout, or in a dedicated page of the client dashboard, and/or modifying (or not, depending on the result of the analysis) the
+smart charging feature.
+
+\closearticle{}
+
+\headline{Competence Profile}
+
+\input{SECTIONS/CompetenceProfile.tex}
+
+\closearticle{}
+
+\headline{Sprints}
+\QueryFiles[sort = name]{SECTIONS/SPRINTS/*.tex}{\input{#1}} %% This line works with the package l3sys-query to dynamically read and render all the tex files in the SPRINTS folder.
+
+\closearticle{}
+
+\headline{Ethics \& AI Use}
+No Generative AI was used during the course of writing this document. All words are mine.
+The \LaTeX{} template used is authored by Matthew Allen and LianTze Lim, and is available on Overleaf under the name of ``Newspaper/news letter template''.
+
+\headline{Managment \& Control}
+All documents, including this one, are written in \LaTeX{} and managed in the following GitHub repo: https://github.com/GuiOliv/FloadingInternship.
+All the prototype code is also included.
+
+\end{multicols*}
+
+\end{document}
