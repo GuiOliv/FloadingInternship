@@ -60,14 +60,14 @@ It is however impossible to know for sure
 without prior in-depth research, and in absence of client interviews.
 The main challenges explored in this assignment will be:
 \begin{itemize}
-    \item To research the necessary data analysis methods in order to produce or contribute to the production of a CSRD report;
+    \item To research the necessary data analysis methods in order to produce or contribute to the production of a CSRD report; \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/field.png}} \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/library.png}}
     \item To build a data analysis pipeline which complies with the requirements of the CSRD, 
-    amongst other EU directives, or can be used by the customers for the purposes of their CSRD reporting;
+    amongst other EU directives, or can be used by the customers for the purposes of their CSRD reporting; \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/lab.png}} \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/Workshop.png}}
     \item To build a maintainable and expandable system that can output the results of the 
-    pipeline in the desired way;
-    \item To ensure that the client's data can securely reach the client, and only the client.
+    pipeline in the desired way; \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/Workshop.png}}
+    \item To ensure that the client's data can securely reach the client, and only the client; \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/field.png}}
     \item To collect, and subsequently deliver relevant metrics that the client's have a 
-    preference for reporting.
+    preference for reporting. \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/field.png}} \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/lab.png}} \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/Workshop.png}}
 \end{itemize}
 Furthermore, the feature must be developed with data privacy in mind i.e. 
 customers can only have access to the data which belongs to them.
@@ -97,17 +97,45 @@ optimised for a more sustainable implementation, thusly improving on
 the reported metrics.
 The main challenges explored in this assignment will be:
 \begin{itemize}
-    \item To research what data analysis methods could be used to validate the null hypothesis;
-    \item To, if the results suggest that the hypothesis is true, modify the current system to identify the overlap between minimal price and CO2 emissions, and suggest that to the client;
-    \item To identify larger patters in the data that could be useful for the further understand of the system and their factors.
+    \item To research what data analysis methods could be used to validate the null hypothesis; \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/library.png}}
+    \item To, if the results suggest that the hypothesis is true, modify the current system to identify the overlap between minimal price and CO2 emissions, and suggest that to the client; \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/field.png}} \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/Workshop.png}}
+    \item To identify larger patters in the data that could be useful for the further understand of the system and their factors. \raisebox{-.3\height}{\includegraphics[width=16px]{IMAGES/lab.png}}
 \end{itemize}
 The company stakeholder will stir the way that the research is implemented, depending on the results. 
+
+\subsection{Objectives}
+
+In summary, the overall objective of this internship is to improve on the transparency and incorporation of Sustainability aspects within FLoading's services.
+The definition of done would be that \textbf{A substantial number of requests metrics, either by the internal or external stakeholders, are made available for customers to see and interact with}.
+Additionally, \textbf{the result of this internship should be a tangible change in how some elements look or operate in the client Dashboard}, or demonstrable evidence that supports the advise given to the internal stakeholders
+and that will shape any implementation decision.
+Part of the definition of done for this project is that any implementation, either new or in the form of alterations or expansions, should be validated for their quality by both internal and external stakeholders.
+
+In more concrete language, requested or brainstormed metrics should, assuming they pass quality validation, be implemented in some capacity in the client Dashboard. If they aren't, there should be a robust explanation 
+corroborating the advice not to implement it.
+The second task of this internship should primarily provide advice based on the results of the analysis. This advice is either to shift implementation, and how to do so, or not to change anything.
+Even if the conclusion of the analysis indicates that the overlap between price-optimal, and most sustainable time span for charging is not substantial, and the advice, for example, involves adding a visible option for the client to choose
+between the cheapest, or most sustainable time span for smart charging, the internal stakeholders might not want this advice to be implement.
+If that is the case, the task should still be considered done, as there was enough evidence from a technical perspective to corroborate the given advice, regardless of the decision to implement or not.
+If the decision is to implement the suggestions based on the analysis, and the implementation is not finalised by the end of the internship, the task should be considered as done if there is enough documentation that can guide
+the planned implementation for future employees to continue.
 
 \subsection{Conditions}
 
 Throughout this project, all documentation will
-be done using \LaTeX paired with Git, for easy version control.
+be done using \LaTeX{} paired with Git, for easy version control.
 All prototyping code will be written in Python Notebook formatting for
-easier documentation, and be in the same git repo as the documentation.
+easier documentation, and be in the same git repo as the documentation, which can be accessed in \url{https://github.com/GuiOliv/FloadingInternship}.
 However, the implementation will be in Floading's private repo. All pull requests in this repo will
 be properly reviewed by the mentor.
+
+Throughout this project, I will be working with Scrum, alongside my coworkers, using Azure DevOps.
+We will have bi-weekly in person sprint reviews on Thursday mornings, where I will take the time to collect feedback on my work.
+I will seek validation for my calculations ad-hoc, when I finish something that needs validating.
+Implementation will be tested with internal and external stakeholders, iteratively. First, I will seek to show my company mentors, and
+when they show satisfaction towards my work, I will then seek to ask company clients for their feedback.
+
+I will prioritise customer suggested metrics or features. This has been agreed with my stakeholders. But, as previously discussed, if clients fail
+to provide requirements, I will then start with the secondary task. 
+If something that has been asked by clients, or that I brainstormed is taking too long to develop, and proves to be a time sink, I will assess if its worth
+continuing, or if its best to give up on that metric and continue onwards with something else.
